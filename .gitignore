@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Human-in-the-loop artifacts (local state, not part of the repo)
+triage_decisions.csv
+
+# Secrets — never commit
+.env
+
+# Local launch-video output - never commit
+brag-output*/
+
+# Training checkpoints: the per-seed dirs and the HF Trainer scratch dir are
+# rebuilt by train_finetune.py; only models/finetune/ (the refit winner) ships.
+models/finetune_ckpts/
+models/finetune_seed*/
+
+# models/finetune/model.safetensors is ~91 MB — under GitHub's 100 MB hard
+# limit, so it is intentionally tracked (a fresh clone can demo without
+# retraining). If you ever train a BIGGER checkpoint (DistilBERT ~268 MB,
+# BART-large-mnli ~1.6 GB), uncomment the next line BEFORE pushing or GitHub
+# will reject the push:
+# models/**/model.safetensors
