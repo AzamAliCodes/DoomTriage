@@ -1,0 +1,72 @@
+{
+  "model": "tfidf+logreg",
+  "split": "test_inrepo",
+  "macro_f1": 0.6906,
+  "accuracy": 0.7922,
+  "n_test": 154,
+  "per_class": {
+    "bug": {
+      "precision": 0.89,
+      "recall": 0.86,
+      "f1": 0.88,
+      "support": 87
+    },
+    "feature": {
+      "precision": 0.66,
+      "recall": 0.91,
+      "f1": 0.76,
+      "support": 32
+    },
+    "documentation": {
+      "precision": 0.82,
+      "recall": 0.5,
+      "f1": 0.62,
+      "support": 28
+    },
+    "question": {
+      "precision": 0.44,
+      "recall": 0.57,
+      "f1": 0.5,
+      "support": 7
+    }
+  },
+  "confusion_matrix": [
+    [
+      75,
+      6,
+      3,
+      3
+    ],
+    [
+      2,
+      29,
+      0,
+      1
+    ],
+    [
+      6,
+      7,
+      14,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      4
+    ]
+  ],
+  "cm_labels": [
+    "bug",
+    "feature",
+    "documentation",
+    "question"
+  ],
+  "latency_ms": {
+    "p50": 0.97,
+    "p95": 1.25,
+    "mean": 0.94,
+    "n": 154,
+    "note": "CPU, batch=1, per-issue end-to-end call, median of warm-up excluded"
+  }
+}
