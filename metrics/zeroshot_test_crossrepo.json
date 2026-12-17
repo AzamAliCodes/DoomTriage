@@ -1,0 +1,46 @@
+{
+  "model": "typeform/distilbert-base-uncased-mnli",
+  "split": "test_crossrepo",
+  "macro_f1": 0.1982,
+  "accuracy": 0.245,
+  "n_test": 200,
+  "confusion_matrix": [
+    [
+      14,
+      29,
+      8,
+      66
+    ],
+    [
+      2,
+      6,
+      3,
+      15
+    ],
+    [
+      2,
+      0,
+      1,
+      5
+    ],
+    [
+      5,
+      13,
+      3,
+      28
+    ]
+  ],
+  "cm_labels": [
+    "bug",
+    "feature",
+    "documentation",
+    "question"
+  ],
+  "latency_ms": {
+    "p50": 329.88,
+    "p95": 448.64,
+    "mean": 337.37,
+    "n": 200,
+    "note": "CPU, batch=1, per-issue pipeline() call"
+  }
+}
