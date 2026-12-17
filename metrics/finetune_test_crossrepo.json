@@ -1,0 +1,59 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "split": "test_crossrepo",
+  "macro_f1": 0.5029,
+  "accuracy": 0.6207,
+  "n_test": 232,
+  "val_macro_f1": 0.719,
+  "selected_seed": 7,
+  "selected_epoch": 8,
+  "seed_val_scores": {
+    "42": 0.7172,
+    "7": 0.719,
+    "123": 0.7172
+  },
+  "epochs": 10,
+  "lr": 2e-05,
+  "batch": 8,
+  "refit": "retrained on train+val at the selected epoch",
+  "loss": "sqrt-inverse-frequency class weights",
+  "confusion_matrix": [
+    [
+      49,
+      50,
+      0,
+      18
+    ],
+    [
+      1,
+      21,
+      0,
+      4
+    ],
+    [
+      0,
+      5,
+      1,
+      2
+    ],
+    [
+      3,
+      5,
+      0,
+      73
+    ]
+  ],
+  "cm_labels": [
+    "bug",
+    "feature",
+    "documentation",
+    "question"
+  ],
+  "latency_ms": {
+    "p50": 32.58,
+    "p95": 60.02,
+    "mean": 41.45,
+    "n": 232,
+    "note": "CPU, batch=1, per-issue end-to-end call, median of warm-up excluded"
+  }
+}
