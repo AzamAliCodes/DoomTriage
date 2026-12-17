@@ -1,0 +1,74 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2 (frozen) + LogReg",
+  "split": "test_crossrepo",
+  "macro_f1": 0.3641,
+  "accuracy": 0.4914,
+  "n_test": 232,
+  "per_class": {
+    "bug": {
+      "precision": 0.91,
+      "recall": 0.25,
+      "f1": 0.39,
+      "support": 117
+    },
+    "feature": {
+      "precision": 0.25,
+      "recall": 0.96,
+      "f1": 0.4,
+      "support": 26
+    },
+    "documentation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 8
+    },
+    "question": {
+      "precision": 0.61,
+      "recall": 0.74,
+      "f1": 0.67,
+      "support": 81
+    }
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "probe": "LogisticRegression(C=1.0, balanced)",
+  "confusion_matrix": [
+    [
+      29,
+      51,
+      1,
+      36
+    ],
+    [
+      1,
+      25,
+      0,
+      0
+    ],
+    [
+      1,
+      5,
+      0,
+      2
+    ],
+    [
+      1,
+      19,
+      1,
+      60
+    ]
+  ],
+  "cm_labels": [
+    "bug",
+    "feature",
+    "documentation",
+    "question"
+  ],
+  "latency_ms": {
+    "p50": 32.38,
+    "p95": 59.64,
+    "mean": 41.06,
+    "n": 232,
+    "note": "CPU, batch=1, per-issue end-to-end call, median of warm-up excluded"
+  }
+}
