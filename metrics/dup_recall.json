@@ -1,0 +1,10 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "backend": "faiss",
+  "k": 5,
+  "recall_at_k": 0.8438,
+  "n_evaluated": 32,
+  "n_indexed": 1001,
+  "n_label_marked": 0,
+  "marker": "two-tier: maintainer 'duplicate' label (n=0) OR heuristic text scan 'duplicate'/'dup of'/'dup-of' in title/body (n=32); the text tier is author-controllable"
+}
