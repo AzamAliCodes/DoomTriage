@@ -1,0 +1,12 @@
+macro-F1: 0.691  accuracy: 0.792
+
+               precision    recall  f1-score   support
+
+          bug       0.89      0.86      0.88        87
+      feature       0.66      0.91      0.76        32
+documentation       0.82      0.50      0.62        28
+     question       0.44      0.57      0.50         7
+
+     accuracy                           0.79       154
+    macro avg       0.70      0.71      0.69       154
+ weighted avg       0.81      0.79      0.79       154

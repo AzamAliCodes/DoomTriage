@@ -1,0 +1,10 @@
+### Confusion matrix — embedlr — test_crossrepo
+
+Rows = true class, columns = predicted class.
+
+| true \ predicted | bug | feature | documentation | question |
+|---|---|---|---|---|
+| **bug** (true) | 29 | 51 | 1 | 36 |
+| **feature** (true) | 1 | 25 | 0 | 0 |
+| **documentation** (true) | 1 | 5 | 0 | 2 |
+| **question** (true) | 1 | 19 | 1 | 60 |

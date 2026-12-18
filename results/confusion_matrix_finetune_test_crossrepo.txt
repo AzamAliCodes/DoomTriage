@@ -1,0 +1,10 @@
+### Confusion matrix — finetune — test_crossrepo
+
+Rows = true class, columns = predicted class.
+
+| true \ predicted | bug | feature | documentation | question |
+|---|---|---|---|---|
+| **bug** (true) | 49 | 50 | 0 | 18 |
+| **feature** (true) | 1 | 21 | 0 | 4 |
+| **documentation** (true) | 0 | 5 | 1 | 2 |
+| **question** (true) | 3 | 5 | 0 | 73 |

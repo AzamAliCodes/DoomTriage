@@ -1,0 +1,10 @@
+### Confusion matrix — zeroshot — test_inrepo
+
+Rows = true class, columns = predicted class.
+
+| true \ predicted | bug | feature | documentation | question |
+|---|---|---|---|---|
+| **bug** (true) | 32 | 15 | 4 | 36 |
+| **feature** (true) | 3 | 9 | 4 | 16 |
+| **documentation** (true) | 2 | 8 | 6 | 12 |
+| **question** (true) | 0 | 4 | 1 | 2 |

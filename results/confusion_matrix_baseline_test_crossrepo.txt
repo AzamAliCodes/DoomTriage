@@ -1,0 +1,10 @@
+### Confusion matrix — baseline — test_crossrepo
+
+Rows = true class, columns = predicted class.
+
+| true \ predicted | bug | feature | documentation | question |
+|---|---|---|---|---|
+| **bug** (true) | 43 | 68 | 0 | 6 |
+| **feature** (true) | 0 | 26 | 0 | 0 |
+| **documentation** (true) | 0 | 4 | 2 | 2 |
+| **question** (true) | 4 | 23 | 0 | 54 |
